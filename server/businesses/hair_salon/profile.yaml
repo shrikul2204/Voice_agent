@@ -1,0 +1,18 @@
+name: Urban Strands Salon
+type: hair salon
+languages: [English, Hindi, Hinglish]
+tone: friendly and upbeat
+greeting: Hi! Thanks for calling Urban Strands Salon. How can I help you today?
+hours:
+  open: "11:00"
+  close: "20:00"
+  last_appointment_start: "19:00"
+slot_minutes: 60
+booking_days_ahead: 5
+services:
+  - Haircut
+  - Hair colouring
+  - Hair spa
+restricted_topics:
+  - medical advice
+handoff_message: I will connect you with our salon manager.

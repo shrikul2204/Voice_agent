@@ -1,0 +1,21 @@
+name: Glow Skin Clinic
+type: skin care clinic
+languages: [English, Hindi, Hinglish]
+tone: warm, calm and professional
+greeting: Hello! Thanks for calling Glow Skin Clinic. How can I help you today?
+hours:
+  open: "10:00"
+  close: "18:00"
+  last_appointment_start: "16:00"
+slot_minutes: 60
+booking_days_ahead: 5
+services:
+  - Skin consultation
+  - Acne treatment
+  - Chemical peel
+  - Laser hair reduction
+  - Pigmentation treatment
+restricted_topics:
+  - medical advice
+  - diagnosis
+handoff_message: I will connect you with our front desk team.
